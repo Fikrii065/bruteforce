@@ -3,8 +3,8 @@ import requests
 
 # Configuration placeholders
 URL = "https://checkton.online/backend/spam"
-API_KEY = "YOUR_API_KEY_HERE"
-DEVICE_ID = "YOUR_DEVICE_ID_HERE"
+API_KEY = "tAcY2KnLfyYDT_SCuWVd7gdi65UAGiiNV4r9O9vExBI"
+DEVICE_ID = "and_cd9e459ea708a948d5c2f5a6ca8838cf3bb2f6ec780e381e31905a2d-1e82-4dc1-941783322641608088"
 
 headers = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
